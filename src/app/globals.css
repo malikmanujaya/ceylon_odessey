@@ -270,6 +270,9 @@ a {
   padding: 7rem var(--pad) 2rem;
   max-width: 100rem;
   width: 100%;
+  /* On shorter screens this box reaches up over the video's pause button.
+     It holds no controls, so let clicks fall through to the button. */
+  pointer-events: none;
 }
 .hero-kicker {
   display: inline-block;
