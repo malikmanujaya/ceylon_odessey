@@ -99,7 +99,7 @@ export const places: Place[] = [
     video: {
       src: "/video/sigiriya-summit.mp4",
       poster: "/video/sigiriya-summit.webp",
-      label: "Drone footage over the brick palace ruins on the summit of Sigiriya",
+      label: "Drone footage of the Lion's Paw gate, the iron stairway up the rock face and the summit palace",
       credit: "7 Zelenskij / Pexels",
     },
   },
@@ -513,8 +513,8 @@ export const ledger: { from: string; to: string; time: string; how: string }[] =
 
 export const credits = {
   videos: [
-    { what: "Sigiriya, Lion's Paw to summit (opening film)", who: "7 Zelenskij", source: "Pexels" },
-    { what: "Sigiriya summit", who: "7 Zelenskij", source: "Pexels" },
+    { what: "Sigiriya summit terraces (opening film)", who: "7 Zelenskij", source: "Pexels" },
+    { what: "Sigiriya, Lion's Paw to summit", who: "7 Zelenskij", source: "Pexels" },
     { what: "Train on the Nine Arch Bridge", who: "Eslam Mohammed Abdelmaksoud", source: "Pexels" },
     { what: "Tea country", who: "Eslam Mohammed Abdelmaksoud", source: "Pexels" },
     { what: "Galle Fort", who: "Eslam Mohammed Abdelmaksoud", source: "Pexels" },

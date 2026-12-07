@@ -57,7 +57,7 @@ export default function Home() {
           <FilmClip
             src="/video/hero-sigiriya.mp4"
             poster="/video/hero-sigiriya.webp"
-            label="Drone footage of Sigiriya: the Lion's Paw gate, the stairway up the rock face and the summit palace"
+            label="Drone footage over the brick palace terraces on the summit of Sigiriya, with forest stretching to the hills"
             className="hero-film"
             eager
           />
@@ -73,7 +73,7 @@ export default function Home() {
                 in each month.
               </p>
               <p className="hero-fig mono">
-                Fig. 1. Sigiriya: the Lion&rsquo;s Paw and the climb to the summit, 7.957° N 80.760° E.
+                Fig. 1. The palace terraces on top of Sigiriya, 7.957° N 80.760° E.
                 <br />
                 Film: 7 Zelenskij / Pexels
               </p>
