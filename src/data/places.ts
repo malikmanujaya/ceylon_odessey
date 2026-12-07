@@ -513,7 +513,7 @@ export const ledger: { from: string; to: string; time: string; how: string }[] =
 
 export const credits = {
   videos: [
-    { what: "Sigiriya in morning mist (opening film)", who: "Chanaka Herath", source: "Pexels" },
+    { what: "Sigiriya, Lion's Paw to summit (opening film)", who: "7 Zelenskij", source: "Pexels" },
     { what: "Sigiriya summit", who: "7 Zelenskij", source: "Pexels" },
     { what: "Train on the Nine Arch Bridge", who: "Eslam Mohammed Abdelmaksoud", source: "Pexels" },
     { what: "Tea country", who: "Eslam Mohammed Abdelmaksoud", source: "Pexels" },
