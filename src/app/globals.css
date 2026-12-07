@@ -1041,9 +1041,15 @@ a {
   stroke: var(--color-gold);
   stroke-width: 1.5;
 }
+.profile-sm {
+  display: none;
+}
 @media (max-width: 520px) {
-  .profile-stn text {
-    font-size: 15px;
+  .profile-lg {
+    display: none;
+  }
+  .profile-sm {
+    display: block;
   }
   .profile-stn.is-minor text {
     display: none;
@@ -1110,7 +1116,29 @@ a {
   white-space: nowrap;
   position: sticky;
   left: 0;
+  z-index: 2;
   background: var(--color-paper-2);
+}
+/* on narrow screens the month cells scroll under the names: cover the gutter
+   to their left and draw a soft edge so the column reads as fixed */
+@media (max-width: 760px) {
+  /* the gutter lives inside the sticky name cell, so it pins flush to the
+     screen edge and nothing shows to its left */
+  .table-scroll {
+    padding-left: 0;
+  }
+  .season-table {
+    min-width: 36rem;
+  }
+  .season-table .st-place {
+    white-space: normal;
+    width: calc(7.5rem + var(--pad));
+    min-width: calc(7.5rem + var(--pad));
+    line-height: 1.05;
+    padding-left: var(--pad);
+    padding-right: 0.6rem;
+    box-shadow: 8px 0 8px -8px rgb(22 33 29 / 0.35);
+  }
 }
 .season-table tbody .st-place {
   font-family: var(--font-display);

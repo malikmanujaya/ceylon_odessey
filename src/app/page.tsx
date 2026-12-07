@@ -16,14 +16,14 @@ const stations = [
   { name: "Ella", m: 1040, t: "6:50" },
 ];
 
-function Profile() {
-  const W = 640;
-  const H = 180;
+// Drawn at two sizes so the labels stay readable: a wide one for tablets and
+// desktops, and a narrow, taller one for phones. CSS shows one or the other.
+function Profile({ W, H, className }: { W: number; H: number; className: string }) {
   const maxM = 2000;
   const pts = stations.map((s, i) => [70 + (i * (W - 100)) / (stations.length - 1), H - 30 - (s.m / maxM) * (H - 60)] as const);
   const d = pts.map(([x, y], i) => `${i ? "L" : "M"} ${x.toFixed(1)} ${y.toFixed(1)}`).join(" ");
   return (
-    <svg viewBox={`0 0 ${W} ${H}`} className="profile" role="img" aria-label="Elevation profile of the railway from Kandy at about 500 metres, climbing to Pattipola at 1,898 metres, then down to Ella at about 1,040 metres.">
+    <svg viewBox={`0 0 ${W} ${H}`} className={`profile ${className}`} role="img" aria-label="Elevation profile of the railway from Kandy at about 500 metres, climbing to Pattipola at 1,898 metres, then down to Ella at about 1,040 metres.">
       {[500, 1000, 1500].map((m) => {
         const y = H - 30 - (m / maxM) * (H - 60);
         return (
@@ -143,7 +143,8 @@ export default function Home() {
                         dozens of tunnels and up to Pattipola, the highest station on the network. Sit on the right
                         leaving Kandy for the best views.
                       </p>
-                      <Profile />
+                      <Profile W={640} H={180} className="profile-lg" />
+                      <Profile W={340} H={190} className="profile-sm" />
                       <table className="timetable">
                         <caption className="sr-only">Approximate elapsed time from Kandy and station elevation</caption>
                         <thead>
